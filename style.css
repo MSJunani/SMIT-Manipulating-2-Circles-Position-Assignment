@@ -1,0 +1,20 @@
+.parent {
+  width: 400px;
+  height: 400px;
+  background-color: rgb(13, 122, 158);
+  border-radius: 50%; 
+  position: relative; 
+  margin: 100px; 
+  box-shadow: 0 0 10px black; 
+}
+
+.child {
+  width: 200px;
+  height: 200px;
+  background-color: rgb(223, 122, 122);
+  border-radius: 50%;
+  position: absolute;
+  top: -10px;  
+  left: -20px; 
+  box-shadow: 0 0 10px black;
+}
